@@ -1,0 +1,7 @@
+*.root
+*.lhe
+*.lhe.gz
+*.hepmc
+*.hepmc.gz
+__pycache__/
+*.log
