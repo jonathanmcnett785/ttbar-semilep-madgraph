@@ -26,7 +26,7 @@ and analyzed in Python to reconstruct the W boson and top quark.
   for W → ℓν.
 - **Hadronic W mass:** a peak near 80–85 GeV. *See limitations: the jet pairing
   is biased toward m_W, so this peak is partly built in.*
-- **Hadronic top mass:** a broad peak at roughly [175–190] GeV, compared with
+- **Hadronic top mass:** a broad peak at roughly 175–190 GeV, compared with
   the input value of 173 GeV, with a long high-mass tail from wrong jet
   combinations and extra radiation.
 
@@ -37,10 +37,10 @@ An inclusive (no selection) sample is shown in `plots/ttbar_plots.png`.
 | Cut | MC events | Efficiency |
 |---|---|---|
 | All events | 10,000 | 1.00 |
-| Exactly 1 lepton (pT > 25 GeV) | [ ] | [ ] |
-| ≥ 4 jets (pT > 25 GeV) | [ ] | [ ] |
-| ≥ 2 b-tagged jets | [ ] | [ ] |
-| MET > 30 GeV | [ ] | [ ~0.12 ] |
+| Exactly 1 lepton (pT > 25 GeV) | 4808 | 0.481 |
+| ≥ 4 jets (pT > 25 GeV) | 3650 | 0.365 |
+| ≥ 2 b-tagged jets | 1517 | 0.152 |
+| MET > 30 GeV | 1164 | 0.116 |
 
 ## Pipeline
 
