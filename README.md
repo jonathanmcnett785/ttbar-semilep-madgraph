@@ -30,7 +30,9 @@ and analyzed in Python to reconstruct the W boson and top quark.
   the input value of 173 GeV, with a long high-mass tail from wrong jet
   combinations and extra radiation.
 
-An inclusive (no selection) sample is shown in ![inclusive ttbar plots](plots/ttbar_plots.png).
+An inclusive (no selection) sample is shown below
+
+![inclusive ttbar plots](plots/ttbar_plots.png)
 
 ### Event selection
 
